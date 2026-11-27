@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+server/tracker.db*
+server/server_config.json
+mobile_app/.dart_tool/
+mobile_app/build/
+mobile_app/.flutter-plugins*
+*.apk
